@@ -19,7 +19,7 @@
             "open_issues": 25,
             "owner": "darius-khll",
             "repo": "golang-developer-roadmap",
-            "stars": 18431,
+            "stars": 18430,
             "topics": [
               "go",
               "golang",
@@ -65,7 +65,7 @@
             "open_issues": 0,
             "owner": "s4kibs4mi",
             "repo": "java-developer-roadmap",
-            "stars": 4551,
+            "stars": 4552,
             "topics": [
               "guidelines",
               "java",
@@ -178,10 +178,10 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T18:47:20Z",
-            "open_issues": 7,
+            "open_issues": 9,
             "owner": "nilbuild",
             "repo": "developer-roadmap",
-            "stars": 372897,
+            "stars": 372947,
             "topics": [
               "angular-roadmap",
               "backend-roadmap",
@@ -252,7 +252,7 @@
             "open_issues": 35,
             "owner": "adam-golab",
             "repo": "react-developer-roadmap",
-            "stars": 18883,
+            "stars": 18882,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:09.129Z"
@@ -372,7 +372,7 @@
             "open_issues": 1,
             "owner": "saifaustcse",
             "repo": "angular-developer-roadmap",
-            "stars": 156,
+            "stars": 157,
             "topics": [
               "angular-developer",
               "angular-developer-roadmap",
@@ -514,7 +514,7 @@
             "open_issues": 13,
             "owner": "skydoves",
             "repo": "android-developer-roadmap",
-            "stars": 7810,
+            "stars": 7808,
             "topics": [
               "android",
               "android-development",
@@ -573,7 +573,7 @@
             "open_issues": 1,
             "owner": "olexale",
             "repo": "flutter_roadmap",
-            "stars": 5936,
+            "stars": 5935,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:09.129Z"
@@ -625,7 +625,7 @@
             "open_issues": 11,
             "owner": "milanm",
             "repo": "DevOps-Roadmap",
-            "stars": 21044,
+            "stars": 21050,
             "topics": [
               "aws",
               "azure",
@@ -759,7 +759,7 @@
             "open_issues": 3,
             "owner": "utilForever",
             "repo": "game-developer-roadmap",
-            "stars": 5794,
+            "stars": 5795,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:09.129Z"
@@ -786,7 +786,7 @@
             "open_issues": 92,
             "owner": "mlabonne",
             "repo": "llm-course",
-            "stars": 85294,
+            "stars": 85311,
             "topics": [
               "course",
               "large-language-models",
@@ -813,7 +813,7 @@
             "open_issues": 12,
             "owner": "microsoft",
             "repo": "AI-For-Beginners",
-            "stars": 71314,
+            "stars": 71326,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -845,7 +845,7 @@
             "open_issues": 93,
             "owner": "floodsung",
             "repo": "Deep-Learning-Papers-Reading-Roadmap",
-            "stars": 39610,
+            "stars": 39608,
             "topics": [
               "deep-learning"
             ]
@@ -868,7 +868,7 @@
             "open_issues": 19,
             "owner": "AMAI-GmbH",
             "repo": "AI-Expert-Roadmap",
-            "stars": 31367,
+            "stars": 31369,
             "topics": [
               "ai",
               "ai-roadmap",
@@ -947,7 +947,7 @@
             "open_issues": 2,
             "owner": "instillai",
             "repo": "deep-learning-roadmap",
-            "stars": 4636,
+            "stars": 4635,
             "topics": [
               "deep-learning",
               "resources"
@@ -1042,7 +1042,7 @@
             "open_issues": 3,
             "owner": "Haozhe-Xing",
             "repo": "agent_learning",
-            "stars": 822,
+            "stars": 825,
             "topics": [
               "agent-learning",
               "agentic-workflow",
@@ -1119,7 +1119,7 @@
             "open_issues": 3,
             "owner": "keyuchen21",
             "repo": "agentic-engineering-handbook",
-            "stars": 600,
+            "stars": 601,
             "topics": [
               "agentic-engineering",
               "agents",
@@ -1170,7 +1170,7 @@
             "open_issues": 1,
             "owner": "thecoder8890",
             "repo": "forward-deployed-engineer-roadmap",
-            "stars": 91,
+            "stars": 92,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:09.129Z"
@@ -1329,7 +1329,7 @@
             "open_issues": 3,
             "owner": "sundowndev",
             "repo": "hacker-roadmap",
-            "stars": 15735,
+            "stars": 15738,
             "topics": [
               "exploitation",
               "frameworks",
@@ -1364,7 +1364,7 @@
             "open_issues": 4,
             "owner": "m3y54m",
             "repo": "Embedded-Engineering-Roadmap",
-            "stars": 14012,
+            "stars": 14020,
             "topics": [
               "electronics",
               "electronics-engineering",
@@ -1398,7 +1398,7 @@
             "open_issues": 5,
             "owner": "TalalAlrawajfeh",
             "repo": "mathematics-roadmap",
-            "stars": 3634,
+            "stars": 3636,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:09.129Z"
@@ -1419,7 +1419,7 @@
             "open_issues": 3,
             "owner": "stemmlerjs",
             "repo": "software-design-and-architecture-roadmap",
-            "stars": 3418,
+            "stars": 3417,
             "topics": [
               "architecture",
               "roadmap",
@@ -1444,7 +1444,7 @@
             "open_issues": 9,
             "owner": "fityanos",
             "repo": "awesome-quality-assurance-roadmap",
-            "stars": 2214,
+            "stars": 2213,
             "topics": [
               "api-testing",
               "automation-test",
@@ -1534,7 +1534,7 @@
             "open_issues": 2,
             "owner": "m3y54m",
             "repo": "FPGA-ASIC-Roadmap",
-            "stars": 735,
+            "stars": 737,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:09.129Z"
@@ -1555,7 +1555,7 @@
             "open_issues": 3,
             "owner": "moshafiei",
             "repo": "system-design-master-plan",
-            "stars": 485,
+            "stars": 484,
             "topics": [
               "project-planning",
               "roadmap",
@@ -1667,7 +1667,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:54:31.728Z",
+    "last_updated": "2026-11-28T18:52:45.148Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of roadmaps.",
@@ -1679,7 +1679,7 @@
       "open_issues": 0,
       "owner": "liuchong",
       "repo": "awesome-roadmaps",
-      "stars": 7512,
+      "stars": 7516,
       "topics": [
         "awesome",
         "awesome-list",
