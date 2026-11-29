@@ -19,7 +19,7 @@
             "open_issues": 25,
             "owner": "darius-khll",
             "repo": "golang-developer-roadmap",
-            "stars": 18430,
+            "stars": 18432,
             "topics": [
               "go",
               "golang",
@@ -95,7 +95,7 @@
             "open_issues": 15,
             "owner": "thecodeholic",
             "repo": "php-developer-roadmap",
-            "stars": 3644,
+            "stars": 3645,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:09.129Z"
@@ -116,7 +116,7 @@
             "open_issues": 2,
             "owner": "salmer",
             "repo": "CppDeveloperRoadmap",
-            "stars": 3582,
+            "stars": 3583,
             "topics": [
               "cpp",
               "developer-experience",
@@ -178,10 +178,10 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T18:47:20Z",
-            "open_issues": 9,
+            "open_issues": 11,
             "owner": "nilbuild",
             "repo": "developer-roadmap",
-            "stars": 372947,
+            "stars": 373030,
             "topics": [
               "angular-roadmap",
               "backend-roadmap",
@@ -221,7 +221,7 @@
             "open_issues": 3,
             "owner": "MoienTajik",
             "repo": "AspNetCore-Developer-Roadmap",
-            "stars": 19665,
+            "stars": 19667,
             "topics": [
               "asp-net-core",
               "aspnet-core",
@@ -514,7 +514,7 @@
             "open_issues": 13,
             "owner": "skydoves",
             "repo": "android-developer-roadmap",
-            "stars": 7808,
+            "stars": 7809,
             "topics": [
               "android",
               "android-development",
@@ -625,7 +625,7 @@
             "open_issues": 11,
             "owner": "milanm",
             "repo": "DevOps-Roadmap",
-            "stars": 21050,
+            "stars": 21048,
             "topics": [
               "aws",
               "azure",
@@ -786,7 +786,7 @@
             "open_issues": 92,
             "owner": "mlabonne",
             "repo": "llm-course",
-            "stars": 85311,
+            "stars": 85331,
             "topics": [
               "course",
               "large-language-models",
@@ -813,7 +813,7 @@
             "open_issues": 12,
             "owner": "microsoft",
             "repo": "AI-For-Beginners",
-            "stars": 71326,
+            "stars": 71379,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -845,7 +845,7 @@
             "open_issues": 93,
             "owner": "floodsung",
             "repo": "Deep-Learning-Papers-Reading-Roadmap",
-            "stars": 39608,
+            "stars": 39607,
             "topics": [
               "deep-learning"
             ]
@@ -900,7 +900,7 @@
             "open_issues": 29,
             "owner": "datastacktv",
             "repo": "data-engineer-roadmap",
-            "stars": 12767,
+            "stars": 12768,
             "topics": [
               "cloud",
               "data-engineer-roadmap",
@@ -971,7 +971,7 @@
             "open_issues": 2,
             "owner": "graykode",
             "repo": "nlp-roadmap",
-            "stars": 3266,
+            "stars": 3265,
             "topics": [
               "keyword",
               "machine-learning",
@@ -1000,7 +1000,7 @@
             "open_issues": 2,
             "owner": "mtahiraslan",
             "repo": "data-analyst-roadmap",
-            "stars": 1146,
+            "stars": 1149,
             "topics": [
               "blogs",
               "businessintelligence",
@@ -1039,10 +1039,10 @@
             "language": "HTML",
             "license": "MIT",
             "last_commit": "2026-11-27T12:07:32Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "Haozhe-Xing",
             "repo": "agent_learning",
-            "stars": 825,
+            "stars": 827,
             "topics": [
               "agent-learning",
               "agentic-workflow",
@@ -1077,7 +1077,7 @@
             "open_issues": 0,
             "owner": "dswh",
             "repo": "ai-engineer-roadmap",
-            "stars": 694,
+            "stars": 693,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:09.129Z"
@@ -1115,7 +1115,7 @@
             "id": 1264123054,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-15T14:44:02Z",
+            "last_commit": "2026-11-29T03:05:52Z",
             "open_issues": 3,
             "owner": "keyuchen21",
             "repo": "agentic-engineering-handbook",
@@ -1254,7 +1254,7 @@
             "open_issues": 2,
             "owner": "Hardik-369",
             "repo": "ROADMAP",
-            "stars": 24,
+            "stars": 25,
             "topics": [
               "ai-engineer",
               "ai-governance",
@@ -1329,7 +1329,7 @@
             "open_issues": 3,
             "owner": "sundowndev",
             "repo": "hacker-roadmap",
-            "stars": 15738,
+            "stars": 15742,
             "topics": [
               "exploitation",
               "frameworks",
@@ -1364,7 +1364,7 @@
             "open_issues": 4,
             "owner": "m3y54m",
             "repo": "Embedded-Engineering-Roadmap",
-            "stars": 14020,
+            "stars": 14034,
             "topics": [
               "electronics",
               "electronics-engineering",
@@ -1398,7 +1398,7 @@
             "open_issues": 5,
             "owner": "TalalAlrawajfeh",
             "repo": "mathematics-roadmap",
-            "stars": 3636,
+            "stars": 3637,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:09.129Z"
@@ -1555,7 +1555,7 @@
             "open_issues": 3,
             "owner": "moshafiei",
             "repo": "system-design-master-plan",
-            "stars": 484,
+            "stars": 485,
             "topics": [
               "project-planning",
               "roadmap",
@@ -1646,7 +1646,7 @@
             "open_issues": 0,
             "owner": "MohamedMuneerM",
             "repo": "knowledge-navigator",
-            "stars": 9,
+            "stars": 10,
             "topics": [
               "curriculum",
               "education",
@@ -1667,7 +1667,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:52:45.148Z",
+    "last_updated": "2026-11-29T19:11:09.783Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of roadmaps.",
@@ -1676,7 +1676,7 @@
       "language": null,
       "license": "NOASSERTION",
       "last_commit": "2026-11-21T17:23:47Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "liuchong",
       "repo": "awesome-roadmaps",
       "stars": 7516,
